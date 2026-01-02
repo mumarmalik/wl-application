@@ -37,4 +37,8 @@
     <ProjectReference Include="..\WL.Authentication.Data\WL.Authentication.Data.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Services\" />
+  </ItemGroup>
+
 </Project>

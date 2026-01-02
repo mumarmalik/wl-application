@@ -2,7 +2,7 @@ using OpenIddict.Abstractions;
 using WL.Authentication.Services.Interface;
 using StackExchange.Redis;
 
-namespace WL.Authentication.API.Services;
+namespace WL.Authentication.Services.Service;
 
 public class TokenRevocationService : ITokenRevocationService
 {
